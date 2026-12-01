@@ -4,15 +4,15 @@ import com.example.floodmonitor.model.Location;
 import com.example.floodmonitor.model.Measurement;
 import com.example.floodmonitor.model.Station;
 import org.springframework.stereotype.Repository;
-
 import java.util.ArrayList;
 import java.util.List;
+import java.util.concurrent.CopyOnWriteArrayList;
 
 @Repository
 public class FloodMonitorRepository {
 
-    private final List<Station> stations = new ArrayList<>();
-    private final List<Measurement> messungen = new ArrayList<>();
+    private final List<Station> stations = new CopyOnWriteArrayList<>();
+    private final List<Measurement> messungen = new CopyOnWriteArrayList<>();
 
     public FloodMonitorRepository() {
         stationsErstellen();

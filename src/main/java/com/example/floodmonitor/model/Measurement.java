@@ -1,6 +1,6 @@
 package com.example.floodmonitor.model;
 
-import com.fasterxml.jackson.dataformat.xml.annotation.JacksonXmlRootElement;
+import tools.jackson.dataformat.xml.annotation.JacksonXmlRootElement;
 
 import java.time.LocalDateTime;
 @JacksonXmlRootElement(localName = "measurement")

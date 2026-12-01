@@ -1,6 +1,6 @@
 package com.example.floodmonitor.exception;
 
-import com.fasterxml.jackson.dataformat.xml.annotation.JacksonXmlRootElement;
+import tools.jackson.dataformat.xml.annotation.JacksonXmlRootElement;
 
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
